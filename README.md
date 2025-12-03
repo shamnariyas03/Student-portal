@@ -1,3 +1,13 @@
+![src5](https://github.com/user-attachments/assets/198dada2-c67e-44e6-a06a-0c7f583f3784)
+![src6](https://github.com/user-attachments/assets/c9041be1-14be-4dda-bc51-43953933d458)
+![src7](https://github.com/user-attachments/assets/d07cc6a8-e4f5-465c-9f43-c864bc45b2cd)
+![src8](https://github.com/user-attachments/assets/efee1fb2-9c27-4126-be1c-3b6f80cac86b)
+![src9](https://github.com/user-attachments/assets/0251a4d1-ddd5-4cbf-8838-f1a6412fb86b)
+![src10](https://github.com/user-attachments/assets/9a0af5ef-f4ae-4eac-8499-7a5380ad1ec7)
+![scr1](https://github.com/user-attachments/assets/55eb9846-7034-4f3d-a50e-43713ca8ddeb)
+![src2](https://github.com/user-attachments/assets/644ce8b9-f1be-4726-bbb9-e67ad3c83a9a)
+![src3](https://github.com/user-attachments/assets/8122d523-ce06-412d-92ba-efd30556484f)
+![src4](https://github.com/user-attachments/assets/0af932dd-0373-4a49-b053-8672a96734ad)
 #  Student Registration Form
 
 A simple yet functional student registration form built with HTML5. This project provides a complete registration system for students to register for various courses offered by WYNXIO.
@@ -78,6 +88,7 @@ HTML-project/
 
 - **HTML5** - Semantic markup and form elements
 - **No Framework** - Pure HTML implementation
+
 
 
 
