@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <header>
+        <table  bgcolor="Darkblue" width="100%">
+            <tr>
+                <td align="center" >
+                 <font color="white"><h1 >WYNXIO</h1></font></td>
+             </tr>
+            <tr>
+               <td align="center" >
+                <font color="white"><h2 >Student Registration Form</h2></font></td>
+            </tr>
+        </table>    
+    </header>
+
+    <nav>
+        <table width="100%" bgcolor="lightblue" cellspacing="10">
+            <tr align="center">
+                
+                <td><a href="index.html"><font color="Black">HOME</font></a></td>
+                <td><a href="st-daashboard.html"><font color="Black">PROFILE</font></a></td>
+                <td><a href="#feedback"><font color="Black">FEEDBACK</font></a></td>
+                <td><a href="downloads.html"><font color="Black">GALLERY</font></a></td>
+                
+            
+            </tr>
+        </table>
+    </nav>
+    <form action="">
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
+            <table cellspacing="10">
+                <tr>
+                    <td><label for="fullname">Full Name:</label></td>
+                    <td><input type="text" id="fullname" placeholder="enter your name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="password">Create Password:</label></td>
+                    <td><input type="password" id="password" placeholder="create a password" required></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email:</label></td>
+                    <td><input type="email" id="email" placeholder="enter your email" required></td>
+                </tr>
+                <tr>
+                    <td><label for="phone">Phone Number:</label></td>
+                    <td><input type="tel" id="phone" placeholder="123-456-7890"></td>
+                </tr>
+                <tr>
+                    <td><label for="age">Age:</label></td>
+                    <td><input type="number" id="age" min="18" max="60" placeholder="18-60"></td>
+                </tr>
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio" name="gender" value="male" id="male"><label for="male">Male</label>
+                        <input type="radio" name="gender" value="female" id="female"><label for="female">Female</label>
+                        <input type="radio" name="gender" value="other" id="other"><label for="other">Other</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="Photoupload">Upload Photo</label></td>
+                    <td><input type="file" id="Photoupload" name="Photoupload"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br><br>
+
+        <fieldset>
+            <legend><b>Educational Information</b></legend>
+            <table cellpadding="10">
+                <tr>
+                    <td>
+                        <label for="qualification">Qualification:</label>
+                        <td><input type="text" id="qualification" required></td>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Passing(Month & Year):</td>
+                    <td><input type="month" id="passing" name="passing"></td>
+                </tr>
+                <tr>
+                    <td>Preferred Study Week:</td>
+                    <td><input type="week" id="studyweek" name="studyweek"></td>
+                </tr>
+                <tr>
+                    <td>Study time:</td>
+                    <td><input type="time" id="studytime" name="studytime"></td>
+                </tr>
+                <tr>
+                    <td>Date of Birth</td>
+                    <td><input type="date" id="dob" name="dob"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br><br>
+
+        <fieldset>
+            <legend><b>Course Selcetion</b></legend>
+            <table cellpadding="10">
+                <tr>
+                    <td>Choose Course:</td>
+                    <td>
+                        <select>
+                            <optgroup >
+                            <option >MERN STACK</option>
+                            <option >React</option>
+                            <option >PYTHON BACKEND</option>
+                            <option >PYTHON REACT FULLSTACK</option>
+                            <option >DATA SCIENCE & ML</option>
+                            <option value>QA Automation</option>
+                            <option >Graphic Design</option>
+                            <option >Devops</option>
+                            </optgroup>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="suggest-course">Suggested Courses:</label></td>
+                    <td>
+                        <input list="course-list" id="suggest-course">
+                        <datalist id="course-list">
+                            <option value="Python Full Stack">
+                            <option value="MERN Stack">
+                            <option value='React'>
+                        </datalist>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+        <br><br>
+
+        <fieldset id="feedback">
+            <legend><b>FeedBack</b></legend>
+            <table cellpadding="10">
+                <tr>
+                    <td>Your FeedBack</td>
+                    <td><textarea rows="4" cols="60"></textarea></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br><br>
+
+        <fieldset>
+            <legend><b>Agreement</b>
+            </legend>
+
+            <input type="checkbox" id="agree" name="agree">
+            <label for="agree">I agree to the <a href="#">Terms & Conditions</
+        </fieldset>
+
+        <br><br>
+
+        <center>
+            <input type="submit" value="Submit Form">
+    &nbsp;&nbsp;&nbsp;
+    <input type="reset" value="Reset">
+        </center>
+         
+        
+    </form>
+</body>
+</html>
